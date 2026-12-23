@@ -90,11 +90,22 @@
   const status = document.getElementById("form-status");
 
   if (form && status) {
+    const field = (name) => form.elements.namedItem(name);
+
+    const reject = (message, name) => {
+      status.classList.add("is-error");
+      status.textContent = message;
+      const input = field(name);
+      if (input) input.focus();
+    };
+
     form.addEventListener("submit", (event) => {
       event.preventDefault();
 
-      const data = new FormData(form);
-      const value = (key) => (data.get(key) || "").toString().trim();
+      const value = (name) => {
+        const input = field(name);
+        return input ? input.value.trim().replace(/\s+/g, " ") : "";
+      };
 
       const name = value("name");
       const phone = value("phone");
@@ -103,30 +114,40 @@
       const location = value("location");
       const details = value("details");
 
-      if (!name || !phone) {
-        status.classList.add("is-error");
-        status.textContent = "Please add your name and phone number.";
-        (!name ? form.name : form.phone).focus();
-        return;
+      if (!name) return reject("Please add your name.", "name");
+      if (!phone) return reject("Please add a phone number so we can reply.", "phone");
+      if (!/^\+?[\d\s()-]{7,}$/.test(phone)) {
+        return reject("That phone number doesn’t look right — digits only, please.", "phone");
       }
 
       const lines = [
-        `Hello RAZUREE, I would like a quotation.`,
-        ``,
+        "Hello RAZUREE, I would like a quotation.",
+        "",
         `Name: ${name}`,
         `Phone: ${phone}`,
         email ? `Email: ${email}` : null,
         `Service: ${service}`,
         location ? `Location: ${location}` : null,
-        details ? `` : null,
-        details || null,
+        details ? "" : null,
+        details ? `Details: ${details}` : null,
       ].filter((line) => line !== null);
 
       const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
 
       status.classList.remove("is-error");
       status.textContent = "Opening WhatsApp with your enquiry…";
-      window.open(url, "_blank", "noopener");
+
+      const chat = window.open(url, "_blank");
+      if (chat) chat.opener = null;
+      else {
+        status.textContent = "Your browser blocked the new tab — ";
+        const link = document.createElement("a");
+        link.href = url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "open WhatsApp here";
+        status.append(link, " to finish sending.");
+      }
     });
   }
 
