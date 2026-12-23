@@ -1,734 +1,495 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en-KE">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RAZUREE HVAC Solutions — Air Conditioning, Refrigeration &amp; Cold Rooms in Kenya</title>
-<meta name="description" content="RAZUREE HVAC Solutions designs, installs and maintains air conditioning, refrigeration and cold-room systems across Kenya. Split units to full-building VRF, engineered to spec. Nairobi-based, EPRA licensed.">
-<meta name="theme-color" content="#040d1c">
-<meta property="og:title" content="RAZUREE HVAC Solutions — Engineering Comfort. Delivering Excellence.">
-<meta property="og:description" content="Air conditioning, refrigeration and cold-room systems engineered for Kenya's climate. Nairobi-based. Nationwide service.">
+<meta name="description" content="RAZUREE designs, installs and maintains air conditioning, refrigeration, cold room and VRF systems for commercial, hospitality, retail and cold-chain operations across Kenya.">
+<meta name="theme-color" content="#173B58">
+<link rel="canonical" href="https://razuree.co.ke/">
 <meta property="og:type" content="website">
+<meta property="og:title" content="RAZUREE HVAC Solutions">
+<meta property="og:description" content="Air conditioning and refrigeration, engineered as one system. Design, installation and maintenance across Kenya.">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta property="og:locale" content="en_KE">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+<!--
+  FOR THE OWNER — carried over from the previous build. These are PLACEHOLDERS,
+  not verified facts. Replace before launch:
+    · telephone +254 712 000 000 (header CTA area, contact, footer, WhatsApp links, main.js)
+    · email hello@razuree.co.ke
+    · address "Ruaraka, off Thika Road, Nairobi"
+    · opening hours
+    · footer photography credit (images are licensed stock, not project photography)
+  No certifications, client references, project counts or warranty terms are claimed
+  on this page. Add them only once they can be substantiated.
+-->
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<a class="skip" href="#main">Skip to main content</a>
-<div class="scroll-progress" aria-hidden="true"><span></span></div>
-
-<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-  <symbol id="snowflake" viewBox="0 0 48 48">
-    <g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
-      <g id="sf-spoke">
-        <path d="M24 4.5V43.5"/>
-        <path d="M24 12.6 17.4 6.6"/>
-        <path d="M24 12.6 30.6 6.6"/>
-        <path d="M24 24l-6.6-6"/>
-        <path d="M24 24l6.6-6"/>
-        <path d="M17.4 41.4 24 35.4"/>
-        <path d="M30.6 41.4 24 35.4"/>
-      </g>
-      <use href="#sf-spoke" transform="rotate(60 24 24)"/>
-      <use href="#sf-spoke" transform="rotate(120 24 24)"/>
-    </g>
-  </symbol>
-
-  <symbol id="ic-ac" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="2.4" y="5.2" width="19.2" height="8.6" rx="2.2"/>
-    <path d="M5.4 10.6h13.2"/>
-    <circle cx="17.9" cy="7.9" r=".9" fill="currentColor" stroke="none"/>
-    <path d="M6.2 17c0 1.7.7 2.7 1.9 3.4M11 17c0 1.7.7 2.7 1.9 3.4M15.8 17c0 1.7.7 2.7 1.9 3.4"/>
-  </symbol>
-
-  <symbol id="ic-tool" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
-  </symbol>
-
-  <symbol id="ic-fridge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="5" y="2.4" width="14" height="19.2" rx="2"/>
-    <path d="M5 9.6h14M8 5.4v2.2M8 12.6v2.6"/>
-  </symbol>
-
-  <symbol id="ic-coldroom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M3.6 20.4V9.2L12 3.6l8.4 5.6v11.2z"/>
-    <path d="M8.8 20.4V14h6.4v6.4"/>
-    <path d="M12 6.6v2.8M10.6 7.3l2.8 1.4M13.4 7.3l-2.8 1.4"/>
-  </symbol>
-
-  <symbol id="ic-vrf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="2.4" y="5.6" width="19.2" height="12.8" rx="2"/>
-    <circle cx="8.2" cy="12" r="3.4"/>
-    <path d="M8.2 12h.01M14.2 9.4h4M14.2 12h4M14.2 14.6h4"/>
-  </symbol>
-
-  <symbol id="ic-consult" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="4.6" y="4.4" width="14.8" height="17" rx="2"/>
-    <rect x="8.8" y="2.4" width="6.4" height="3.8" rx="1.1"/>
-    <path d="M8.6 12.4l2.2 2.2 4.6-4.6"/>
-  </symbol>
-
-  <symbol id="ic-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M21.6 16.9v2.8a2 2 0 0 1-2.2 2 19.6 19.6 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.6 19.6 0 0 1 1.8 4a2 2 0 0 1 2-2.2h2.8a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L7.6 9.4a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/>
-  </symbol>
-
-  <symbol id="ic-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="2.4" y="4.6" width="19.2" height="14.8" rx="2"/>
-    <path d="M3 6.4l9 6.4 9-6.4"/>
-  </symbol>
-
-  <symbol id="ic-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M12 21.2s7.2-6.4 7.2-11.4a7.2 7.2 0 1 0-14.4 0c0 5 7.2 11.4 7.2 11.4z"/>
-    <circle cx="12" cy="9.6" r="2.6"/>
-  </symbol>
-
-  <symbol id="ic-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="12" cy="12" r="9.2"/>
-    <path d="M12 6.8V12l3.6 2.2"/>
-  </symbol>
-
-  <symbol id="ic-whatsapp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M20.8 11.7a8.9 8.9 0 0 1-13.2 7.8L3.2 20.8l1.4-4.2A8.9 8.9 0 1 1 20.8 11.7z"/>
-    <path d="M8.9 8.2c.3 2.4 2.6 4.7 5 5l.8-1.1 1.6.8c-.2 1.2-1.3 1.8-2.4 1.6-2.5-.5-4.8-2.8-5.3-5.3-.2-1.1.4-2.2 1.6-2.4l.8 1.6z"/>
-  </symbol>
-
-  <symbol id="ic-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M4.5 12h15M13 5.5l6.5 6.5-6.5 6.5"/>
-  </symbol>
-</svg>
-
-<header class="site-head" id="top">
-  <div class="wrap site-head__inner">
+<header class="site-header" id="site-header">
+  <div class="site-header__inner">
     <a class="brand" href="#top" aria-label="RAZUREE HVAC Solutions — home">
-      <svg class="brand__mark" aria-hidden="true"><use href="#snowflake"/></svg>
-      <span class="brand__type">
+      <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round">
+          <g id="flake-arm">
+            <path d="M12 1.9v20.2"/>
+            <path d="M12 5.7 9.2 2.9M12 5.7l2.8-2.8"/>
+            <path d="M12 18.3l-2.8 2.8M12 18.3l2.8 2.8"/>
+          </g>
+          <use href="#flake-arm" transform="rotate(60 12 12)"/>
+          <use href="#flake-arm" transform="rotate(120 12 12)"/>
+        </g>
+      </svg>
+      <span class="brand__text">
         <span class="brand__name">RAZUREE</span>
-        <span class="brand__sub">HVAC SOLUTIONS</span>
+        <span class="brand__sub">HVAC Solutions</span>
       </span>
     </a>
 
     <nav class="nav" id="nav" aria-label="Primary">
+      <a href="#about">Company</a>
       <a href="#services">Services</a>
-      <a href="#why">Why us</a>
+      <a href="#capabilities">Capability</a>
       <a href="#process">Process</a>
       <a href="#faq">FAQ</a>
-      <a href="#contact">Contact</a>
-      <a class="btn nav__cta" href="#contact">Book a site survey</a>
+      <a class="nav__cta" href="#contact">Request a quotation</a>
     </nav>
 
-    <div class="site-head__cta">
-      <a class="head-phone" href="tel:+254712000000">
-        <svg aria-hidden="true"><use href="#ic-phone"/></svg>
-        <span>+254 712 000 000</span>
-      </a>
-      <a class="btn btn--sm" href="#contact">Book a survey</a>
-      <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
-        <span></span><span></span>
-      </button>
-    </div>
+    <a class="btn btn--cream header-cta" href="#contact">Request a quotation</a>
+
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
   </div>
 </header>
 
 <main id="main">
 
-<section class="hero" aria-labelledby="hero-title">
-  <div class="hero__grid wrap">
-    <div class="hero__copy">
-      <p class="eyebrow hero__eyebrow"><span class="pulse" aria-hidden="true"></span>Nairobi, Kenya <span class="sep">/</span> Nationwide service</p>
-
-      <h1 id="hero-title">
-        <span class="hero__line">Cool air,</span>
-        <span class="hero__line accent">engineered —</span>
-        <span class="hero__line">not guessed.</span>
-      </h1>
-
-      <p class="lead">We design, install and maintain air conditioning, refrigeration and cold-room systems across Kenya. From a single split unit to a full-building VRF, every system is sized, piped and commissioned to spec.</p>
-
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="hero__text">
+      <p class="hero__kicker">Air conditioning · Refrigeration · Cold rooms</p>
+      <h1 class="hero__title">Air conditioning and refrigeration, engineered as one&nbsp;system.</h1>
+      <p class="hero__lede">RAZUREE designs, installs and maintains HVAC systems for offices, hotels, retail, healthcare and cold-chain operators across Kenya — sized for the climate they work in, not for a catalogue page.</p>
       <div class="hero__actions">
-        <a class="btn" href="#contact">
-          Book a site survey
-          <svg class="btn__icon" aria-hidden="true"><use href="#ic-arrow"/></svg>
-        </a>
-        <a class="btn btn--ghost" href="https://wa.me/254712000000?text=Hi%20RAZUREE%2C%20I%27d%20like%20to%20discuss%20an%20HVAC%20project." target="_blank" rel="noopener">
-          <svg class="btn__icon" aria-hidden="true"><use href="#ic-whatsapp"/></svg>
-          WhatsApp us
-        </a>
+        <a class="btn btn--navy" href="#contact">Request a quotation</a>
+        <a class="link-arrow" href="#services">Explore our services</a>
       </div>
-
-      <dl class="hero__meta">
-        <div>
-          <dt>Licensed</dt>
-          <dd>EPRA &amp; NCA registered</dd>
-        </div>
-        <div>
-          <dt>Response</dt>
-          <dd>Within 24 hours</dd>
-        </div>
-        <div>
-          <dt>Warranty</dt>
-          <dd>12 months, workmanship</dd>
-        </div>
-      </dl>
-    </div>
-
-    <figure class="schematic">
-      <div class="schematic__frame">
-        <svg class="schematic__art" viewBox="0 0 620 690" role="img" aria-labelledby="schematic-title">
-          <title id="schematic-title">Technical drawing of a wall-mounted split air conditioner, with airflow lines, a city skyline and system specification figures</title>
-          <defs>
-            <linearGradient id="g-unit" x1="0" y1="0" x2="0.55" y2="1">
-              <stop offset="0" stop-color="#16456f"/>
-              <stop offset="0.55" stop-color="#0c2745"/>
-              <stop offset="1" stop-color="#071628"/>
-            </linearGradient>
-            <linearGradient id="g-louver" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#2b9bff" stop-opacity=".6"/>
-              <stop offset="1" stop-color="#2b9bff" stop-opacity=".05"/>
-            </linearGradient>
-            <linearGradient id="g-bar" x1="0" y1="1" x2="0" y2="0">
-              <stop offset="0" stop-color="#0b2440"/>
-              <stop offset="1" stop-color="#15426b"/>
-            </linearGradient>
-            <radialGradient id="g-glow" cx=".5" cy=".5" r=".5">
-              <stop offset="0" stop-color="#2b9bff" stop-opacity=".28"/>
-              <stop offset="1" stop-color="#2b9bff" stop-opacity="0"/>
-            </radialGradient>
-            <pattern id="p-grille" width="14" height="14" patternUnits="userSpaceOnUse">
-              <path d="M0 13.5h14" stroke="#66c2ff" stroke-opacity=".2" stroke-width="1"/>
-            </pattern>
-            <pattern id="p-win" width="16" height="18" patternUnits="userSpaceOnUse">
-              <path d="M4 6h8M4 12h8" stroke="#9fc7ef" stroke-opacity=".3" stroke-width="1"/>
-            </pattern>
-          </defs>
-
-          <ellipse cx="300" cy="320" rx="290" ry="252" fill="url(#g-glow)"/>
-
-          <g class="schematic__ring">
-            <circle cx="300" cy="320" r="230" fill="none" stroke="#2b9bff" stroke-opacity=".22" stroke-width="1" stroke-dasharray="2 9"/>
-            <circle cx="300" cy="320" r="182" fill="none" stroke="#8fa6c0" stroke-opacity=".14" stroke-width="1"/>
-          </g>
-
-          <g class="schematic__cross" stroke="#2b9bff" stroke-opacity=".5" stroke-width="1">
-            <path d="M300 92v18M291 101h18"/>
-            <path d="M300 530v18M291 539h18"/>
-            <path d="M46 320h18M55 311v18"/>
-            <path d="M556 320h18M565 311v18"/>
-          </g>
-
-          <g class="schematic__meta">
-            <text x="40" y="44">RAZUREE HVAC / SHEET 01</text>
-            <text x="580" y="44" text-anchor="end">SPLIT SYSTEM · WALL MOUNT</text>
-            <path d="M40 54h540" stroke="#8fa6c0" stroke-opacity=".18"/>
-          </g>
-
-          <g class="schematic__skyline">
-            <rect x="436" y="352" width="42" height="148" rx="2" fill="url(#g-bar)" stroke="#2b9bff" stroke-opacity=".28"/>
-            <rect x="484" y="316" width="36" height="184" rx="2" fill="url(#g-bar)" stroke="#2b9bff" stroke-opacity=".32"/>
-            <rect x="526" y="364" width="30" height="136" rx="2" fill="url(#g-bar)" stroke="#2b9bff" stroke-opacity=".24"/>
-            <rect x="562" y="334" width="24" height="166" rx="2" fill="url(#g-bar)" stroke="#2b9bff" stroke-opacity=".28"/>
-            <rect x="440" y="358" width="34" height="136" fill="url(#p-win)"/>
-            <rect x="488" y="322" width="28" height="172" fill="url(#p-win)"/>
-            <rect x="530" y="370" width="22" height="124" fill="url(#p-win)"/>
-            <rect x="566" y="340" width="16" height="154" fill="url(#p-win)"/>
-          </g>
-
-          <g class="schematic__wave">
-            <path d="M44 492c104-44 198-36 302 6 78 32 152 36 232-2" fill="none" stroke="#2b9bff" stroke-opacity=".42" stroke-width="1.6"/>
-            <path d="M44 512c104-44 198-36 302 6 78 32 152 36 232-6" fill="none" stroke="#2b9bff" stroke-opacity=".16" stroke-width="1.2"/>
-          </g>
-
-          <g class="schematic__unit">
-            <ellipse cx="310" cy="384" rx="172" ry="7" fill="#010610" fill-opacity=".45"/>
-            <rect x="118" y="228" width="384" height="150" rx="26" fill="url(#g-unit)" stroke="#5cb4f5" stroke-opacity=".55" stroke-width="1.4"/>
-            <path d="M148 240h324" stroke="#c9e6ff" stroke-opacity=".28" stroke-width="1.4"/>
-            <rect x="136" y="252" width="348" height="56" rx="5" fill="url(#p-grille)" stroke="#8fa6c0" stroke-opacity=".18"/>
-            <text x="310" y="286" text-anchor="middle" class="is-mark">RAZUREE</text>
-            <rect x="136" y="314" width="348" height="26" rx="4" fill="#04101f" stroke="#2b9bff" stroke-opacity=".3"/>
-            <g stroke="#0a1e36" stroke-width="1.6">
-              <path d="M142 321h336M142 328h336M142 335h336"/>
-            </g>
-            <rect x="136" y="340" width="348" height="15" rx="7" fill="url(#g-louver)"/>
-            <circle cx="470" cy="262" r="2.6" fill="#3ddc97"/>
-            <circle cx="470" cy="262" r="8" fill="#3ddc97" fill-opacity=".16"/>
-            <path d="M502 252v102" stroke="#2b9bff" stroke-opacity=".18"/>
-          </g>
-
-          <g class="schematic__air" fill="none" stroke="#66c2ff" stroke-linecap="round">
-            <path d="M168 358c-14 56 18 96 76 112" stroke-opacity=".5" stroke-width="1.8" stroke-dasharray="13 11"/>
-            <path d="M244 358c-6 62 30 106 92 120" stroke-opacity=".34" stroke-width="1.8" stroke-dasharray="13 11"/>
-            <path d="M320 358c2 68 42 114 104 128" stroke-opacity=".2" stroke-width="1.8" stroke-dasharray="13 11"/>
-          </g>
-
-          <g class="schematic__snow">
-            <circle cx="110" cy="150" r="50" fill="#071a33" fill-opacity=".85" stroke="#2b9bff" stroke-opacity=".4" stroke-dasharray="4 6"/>
-            <use href="#snowflake" x="88" y="128" width="44" height="44" color="#7ecbff"/>
-          </g>
-          <g class="schematic__leader" fill="none" stroke="#2b9bff" stroke-opacity=".45" stroke-dasharray="3 4">
-            <path d="M110 200v14h30"/>
-            <path d="M148 210l-8 4 8 4" />
-          </g>
-          <text x="156" y="214">INDOOR UNIT</text>
-
-          <g class="schematic__specs">
-            <g stroke="#2b9bff" stroke-opacity=".5" stroke-width="1">
-              <path d="M40 574h12M46 568v12"/>
-              <path d="M40 616h12M46 610v12"/>
-              <path d="M330 574h12M336 568v12"/>
-              <path d="M330 616h12M336 610v12"/>
-            </g>
-            <text x="64" y="572">01 · COOLING CAPACITY</text>
-            <text x="64" y="590" class="is-value">36,000 BTU</text>
-            <text x="64" y="614">02 · SOUND PRESSURE</text>
-            <text x="64" y="632" class="is-value">≤ 39 dB(A) QUIET</text>
-            <text x="354" y="572">03 · COVERAGE</text>
-            <text x="354" y="590" class="is-value">38–45 M² / UNIT</text>
-            <text x="354" y="614">04 · REFRIGERANT</text>
-            <text x="354" y="632" class="is-value">R32 · LOW GWP</text>
-          </g>
-
-          <g class="schematic__ruler" stroke="#8fa6c0" stroke-opacity=".25">
-            <path d="M40 668h540"/>
-            <path d="M40 668v5M80 668v5M120 668v5M160 668v5M200 668v5M240 668v5M280 668v5M320 668v5M360 668v5M400 668v5M440 668v5M480 668v5M520 668v5M560 668v5M580 668v5"/>
-            <path d="M120 668v9M240 668v9M360 668v9M480 668v9"/>
-          </g>
-        </svg>
-        <span class="schematic__stamp">FIG. 01</span>
-      </div>
-    </figure>
-  </div>
-
-  <div class="hero__brands wrap">
-    <span class="hero__brands-label">Equipment we install &amp; service</span>
-    <ul class="hero__brands-list">
-      <li>Daikin</li><li>LG</li><li>Samsung</li><li>Midea</li><li>Carrier</li><li>Panasonic</li><li>Gree</li><li>Trane</li>
-    </ul>
-  </div>
-</section>
-
-<div class="ticker" aria-hidden="true">
-  <div class="ticker__track">
-    <span>Air conditioning</span><svg><use href="#snowflake"/></svg>
-    <span>Cold rooms</span><svg><use href="#snowflake"/></svg>
-    <span>VRF &amp; VRV</span><svg><use href="#snowflake"/></svg>
-    <span>Chillers</span><svg><use href="#snowflake"/></svg>
-    <span>Refrigeration</span><svg><use href="#snowflake"/></svg>
-    <span>Ducting</span><svg><use href="#snowflake"/></svg>
-    <span>Maintenance contracts</span><svg><use href="#snowflake"/></svg>
-    <span>Load calculations</span><svg><use href="#snowflake"/></svg>
-    <span>Air conditioning</span><svg><use href="#snowflake"/></svg>
-    <span>Cold rooms</span><svg><use href="#snowflake"/></svg>
-    <span>VRF &amp; VRV</span><svg><use href="#snowflake"/></svg>
-    <span>Chillers</span><svg><use href="#snowflake"/></svg>
-    <span>Refrigeration</span><svg><use href="#snowflake"/></svg>
-    <span>Ducting</span><svg><use href="#snowflake"/></svg>
-    <span>Maintenance contracts</span><svg><use href="#snowflake"/></svg>
-    <span>Load calculations</span><svg><use href="#snowflake"/></svg>
-  </div>
-</div>
-
-<section class="section services" id="services" aria-labelledby="services-title">
-  <div class="wrap">
-    <header class="section__head">
-      <p class="eyebrow"><span class="eyebrow__num">01</span>Services</p>
-      <h2 id="services-title">Six disciplines.<br>One accountable team.</h2>
-      <p class="section__lead">Cooling, refrigeration and the pipework between them sit under one contract — so nobody points at the other contractor when the room runs warm.</p>
-    </header>
-
-    <div class="cards">
-      <article class="card">
-        <span class="card__num">01</span>
-        <svg class="card__icon" aria-hidden="true"><use href="#ic-ac"/></svg>
-        <h3>Air conditioning installation</h3>
-        <p>Split, cassette, ducted and multi-split systems sized from a real heat-load calculation. Nitrogen-purged pipework, deep vacuum, torque-tightened flares.</p>
-        <ul class="card__tags"><li>Split</li><li>Cassette</li><li>Ducted</li></ul>
-      </article>
-
-      <article class="card">
-        <span class="card__num">02</span>
-        <svg class="card__icon" aria-hidden="true"><use href="#ic-tool"/></svg>
-        <h3>HVAC maintenance &amp; servicing</h3>
-        <p>Scheduled preventive maintenance with filter and coil cleaning, gas top-up, electrical checks and a written condition report after every visit.</p>
-        <ul class="card__tags"><li>PPM</li><li>Contracts</li><li>Repairs</li></ul>
-      </article>
-
-      <article class="card">
-        <span class="card__num">03</span>
-        <svg class="card__icon" aria-hidden="true"><use href="#ic-fridge"/></svg>
-        <h3>Refrigeration systems</h3>
-        <p>Display chillers, bottle coolers, prep counters and blast freezers for retail, hospitality and food production — designed, retrofitted and repaired.</p>
-        <ul class="card__tags"><li>Retail</li><li>F&amp;B</li><li>Blast chill</li></ul>
-      </article>
-
-      <article class="card">
-        <span class="card__num">04</span>
-        <svg class="card__icon" aria-hidden="true"><use href="#ic-coldroom"/></svg>
-        <h3>Cold rooms</h3>
-        <p>Modular and built-in cold rooms from 4 m³ to 200 m³: insulated panels, sliding doors, condensing units, controllers and temperature alarms.</p>
-        <ul class="card__tags"><li>Agri</li><li>Pharma</li><li>4–200 m³</li></ul>
-      </article>
-
-      <article class="card">
-        <span class="card__num">05</span>
-        <svg class="card__icon" aria-hidden="true"><use href="#ic-vrf"/></svg>
-        <h3>VRF &amp; VRV systems</h3>
-        <p>Multi-zone inverter systems for offices, hotels and apartments. Manufacturer-certified commissioning, leak testing and per-zone balancing.</p>
-        <ul class="card__tags"><li>Offices</li><li>Hotels</li><li>Apartments</li></ul>
-      </article>
-
-      <article class="card">
-        <span class="card__num">06</span>
-        <svg class="card__icon" aria-hidden="true"><use href="#ic-consult"/></svg>
-        <h3>Consultancy &amp; support</h3>
-        <p>Load calculations, system audits, tender specifications and bills of quantities, energy-saving retrofits and training for in-house facilities teams.</p>
-        <ul class="card__tags"><li>Audits</li><li>BOQ</li><li>Training</li></ul>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="band" aria-label="Company at a glance">
-  <div class="wrap band__grid">
-    <div class="stat">
-      <span class="stat__num" data-count="480">480<em>+</em></span>
-      <span class="stat__label">Systems commissioned</span>
-    </div>
-    <div class="stat">
-      <span class="stat__num" data-count="9">9</span>
-      <span class="stat__label">Years in the field</span>
-    </div>
-    <div class="stat">
-      <span class="stat__num" data-count="24">24<em>hr</em></span>
-      <span class="stat__label">Response, Nairobi metro</span>
-    </div>
-    <div class="stat">
-      <span class="stat__num" data-count="8">8</span>
-      <span class="stat__label">Counties served</span>
-    </div>
-  </div>
-</section>
-
-<section class="section why" id="why" aria-labelledby="why-title">
-  <div class="wrap why__grid">
-    <div class="why__intro">
-      <p class="eyebrow"><span class="eyebrow__num">02</span>Why RAZUREE</p>
-      <h2 id="why-title">Anyone can fit a unit. Fewer can make it last.</h2>
-      <p class="section__lead">Kenya is hard on equipment: coastal salt, upcountry dust, long power cuts and a hot season that finds every undersized system. We build for that from the first survey.</p>
-      <figure class="why__quote">
-        <blockquote>Engineering comfort is a discipline, not a slogan. We measure, we document, we come back.</blockquote>
-        <figcaption>Razuree engineering team</figcaption>
-      </figure>
-
-      <div class="creds">
-        <span class="k">Credentials</span>
-        <ul class="chips">
-          <li>EPRA licensed</li><li>NCA registered</li><li>KEBS compliant</li><li>Insured works</li>
-        </ul>
-      </div>
-    </div>
-
-    <ol class="reasons">
-      <li class="reason">
-        <span class="reason__idx">A</span>
-        <div>
-          <h3>Sized, not sold</h3>
-          <p>A heat-load calculation comes before a quote. You get the capacity the room actually needs — not the biggest box in the warehouse.</p>
-        </div>
-      </li>
-      <li class="reason">
-        <span class="reason__idx">B</span>
-        <div>
-          <h3>Built for Kenyan conditions</h3>
-          <p>Anti-corrosion coil treatment for Mombasa and Malindi, high-dust filtration for dry regions, and surge protection for unstable supply.</p>
-        </div>
-      </li>
-      <li class="reason">
-        <span class="reason__idx">C</span>
-        <div>
-          <h3>Spares on the shelf</h3>
-          <p>Common compressors, boards, fans and controllers stocked in Nairobi, so a repair is days — not a six-week import wait.</p>
-        </div>
-      </li>
-      <li class="reason">
-        <span class="reason__idx">D</span>
-        <div>
-          <h3>Paperwork that holds up</h3>
-          <p>Pressure-test records, commissioning sheets, as-built drawings and warranty documents handed over for your audit file.</p>
-        </div>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<section class="section process" id="process" aria-labelledby="process-title">
-  <div class="wrap">
-    <header class="section__head section__head--center">
-      <p class="eyebrow"><span class="eyebrow__num">03</span>Process</p>
-      <h2 id="process-title">From survey to scheduled service</h2>
-      <p class="section__lead">Four steps, one point of contact, and a date you can hold us to.</p>
-    </header>
-
-    <ol class="steps">
-      <li class="step">
-        <span class="step__num" aria-hidden="true">01</span>
-        <h3>Site survey</h3>
-        <p>Room dimensions, glass area, occupancy, existing pipework and power. Free within Nairobi metro.</p>
-        <span class="step__meta">1–2 days</span>
-      </li>
-      <li class="step">
-        <span class="step__num" aria-hidden="true">02</span>
-        <h3>Design &amp; quote</h3>
-        <p>Heat-load figures, equipment specification and a transparent bill of quantities. No hidden consumables.</p>
-        <span class="step__meta">3–5 days</span>
-      </li>
-      <li class="step">
-        <span class="step__num" aria-hidden="true">03</span>
-        <h3>Install &amp; commission</h3>
-        <p>Factory-trained technicians, pressure test, vacuum, charge and a witnessed handover with readings.</p>
-        <span class="step__meta">Per programme</span>
-      </li>
-      <li class="step">
-        <span class="step__num" aria-hidden="true">04</span>
-        <h3>Maintain</h3>
-        <p>Quarterly or half-yearly service visits, filter and coil care, plus a 24-hour fault line for contract clients.</p>
-        <span class="step__meta">Ongoing</span>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<section class="section sectors" aria-labelledby="sectors-title">
-  <div class="wrap">
-    <div class="sectors__head">
-      <p class="eyebrow"><span class="eyebrow__num">04</span>Sectors</p>
-      <h2 id="sectors-title">Where our work runs</h2>
-    </div>
-    <ul class="sectors__list">
-      <li><span>01</span>Hotels &amp; restaurants</li>
-      <li><span>02</span>Offices &amp; co-working</li>
-      <li><span>03</span>Retail &amp; supermarkets</li>
-      <li><span>04</span>Healthcare &amp; laboratories</li>
-      <li><span>05</span>Agriculture &amp; cold chain</li>
-      <li><span>06</span>Data &amp; server rooms</li>
-      <li><span>07</span>Schools &amp; campuses</li>
-      <li><span>08</span>Residential estates</li>
-    </ul>
-  </div>
-</section>
-
-<section class="section proof" aria-labelledby="proof-title">
-  <div class="wrap">
-    <header class="section__head">
-      <p class="eyebrow"><span class="eyebrow__num">05</span>Clients</p>
-      <h2 id="proof-title">The call-back test</h2>
-      <p class="section__lead">Our measure of a good installation is simple: it should not need us again until the next scheduled service.</p>
-    </header>
-
-    <div class="quotes">
-      <figure class="quote">
-        <blockquote>Two units failed in the salt air inside a year. Razuree stripped them, coated the coils and re-piped the drains. Eighteen months on, not a single call-back.</blockquote>
-        <figcaption><strong>Peter K.</strong><span>Owner, beachfront restaurant — Nyali, Mombasa</span></figcaption>
-      </figure>
-      <figure class="quote">
-        <blockquote>They surveyed the floor, re-specified the VRF and commissioned it over a weekend so we lost no working days. The zone balancing actually holds.</blockquote>
-        <figcaption><strong>Grace W.</strong><span>Facilities manager, office block — Westlands, Nairobi</span></figcaption>
-      </figure>
-      <figure class="quote">
-        <blockquote>The cold room held temperature through a changeover, and the alarm reached the right phone. That one alert saved a full consignment.</blockquote>
-        <figcaption><strong>Aisha M.</strong><span>Operations lead, cold-chain distributor — Thika</span></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<section class="section faq" id="faq" aria-labelledby="faq-title">
-  <div class="wrap faq__grid">
-    <header class="faq__intro">
-      <p class="eyebrow"><span class="eyebrow__num">06</span>FAQ</p>
-      <h2 id="faq-title">Straight answers</h2>
-      <p class="section__lead">Anything not covered here, ask us directly — we answer WhatsApp within one working hour.</p>
-      <a class="link-arrow" href="https://wa.me/254712000000" target="_blank" rel="noopener">
-        Ask on WhatsApp
-        <svg aria-hidden="true"><use href="#ic-arrow"/></svg>
-      </a>
-    </header>
-
-    <div class="faq__list">
-      <details class="faq__item">
-        <summary>Do you charge for a site survey?</summary>
-        <div class="faq__body"><p>No — surveys within the Nairobi metro are free. For projects in other counties we quote a fixed survey fee and credit it against the project if you proceed.</p></div>
-      </details>
-      <details class="faq__item">
-        <summary>How long does a split unit installation take?</summary>
-        <div class="faq__body"><p>A straightforward wall-mounted split takes three to five hours, including pipework, vacuum and testing. Concealed pipework, multi-storey risers or several units run to one or two days.</p></div>
-      </details>
-      <details class="faq__item">
-        <summary>Do you supply the equipment, or only install?</summary>
-        <div class="faq__body"><p>Both. We supply through authorised distributors with full manufacturer warranty, and we also install client-supplied equipment after a compatibility and capacity check.</p></div>
-      </details>
-      <details class="faq__item">
-        <summary>Which brands do you service?</summary>
-        <div class="faq__body"><p>Daikin, LG, Samsung, Midea, Carrier, Panasonic, Gree, Trane and Hitachi — split and VRF — plus commercial refrigeration packs and cold-room panels and controllers.</p></div>
-      </details>
-      <details class="faq__item">
-        <summary>Do you work outside Nairobi?</summary>
-        <div class="faq__body"><p>Yes. Alongside Nairobi we run regular programmes in Kiambu, Machakos, Kajiado, Nakuru, Mombasa, Kisumu and Eldoret, and take projects elsewhere on a scheduled basis.</p></div>
-      </details>
-      <details class="faq__item">
-        <summary>What changes for coastal installations?</summary>
-        <div class="faq__body"><p>Marine-grade brackets and fixings, anti-corrosion coil coating, sealed electrical enclosures and shorter condenser-cleaning intervals. Salt air is the main reason units fail early in Mombasa and Malindi.</p></div>
-      </details>
-      <details class="faq__item">
-        <summary>What warranty and payment terms apply?</summary>
-        <div class="faq__body"><p>Twelve months on workmanship, with the manufacturer's warranty on equipment — typically one to five years. We invoice on LPO for corporate clients and accept M-Pesa, cheque and bank transfer.</p></div>
-      </details>
-      <details class="faq__item">
-        <summary>Do you offer maintenance contracts?</summary>
-        <div class="faq__body"><p>Quarterly, half-yearly or annual, priced per unit and per site. Contracts include a response SLA, scheduled filter and coil care, and discounted parts.</p></div>
-      </details>
-    </div>
-  </div>
-</section>
-
-<section class="section contact" id="contact" aria-labelledby="contact-title">
-  <div class="wrap contact__grid">
-    <div class="contact__info">
-      <p class="eyebrow"><span class="eyebrow__num">07</span>Contact</p>
-      <h2 id="contact-title">Tell us the room.<br>We'll work out the load.</h2>
-      <p class="section__lead">Send the details below and an engineer — not a call centre — comes back with next steps, usually the same working day.</p>
-
-      <ul class="contact__list">
-        <li>
-          <svg aria-hidden="true"><use href="#ic-phone"/></svg>
-          <div><span class="k">Call or WhatsApp</span><a href="tel:+254712000000">+254 712 000 000</a></div>
-        </li>
-        <li>
-          <svg aria-hidden="true"><use href="#ic-mail"/></svg>
-          <div><span class="k">Email</span><a href="mailto:hello@razuree.co.ke">hello@razuree.co.ke</a></div>
-        </li>
-        <li>
-          <svg aria-hidden="true"><use href="#ic-pin"/></svg>
-          <div><span class="k">Workshop &amp; office</span><span>Ruaraka, off Thika Road, Nairobi</span></div>
-        </li>
-        <li>
-          <svg aria-hidden="true"><use href="#ic-clock"/></svg>
-          <div><span class="k">Hours</span><span>Mon–Fri 08:00–17:30 · Sat 09:00–13:00 · Emergency line 24/7</span></div>
-        </li>
+      <ul class="hero__disciplines" aria-label="Scope of work">
+        <li>Design</li>
+        <li>Installation</li>
+        <li>Maintenance</li>
+        <li>Service</li>
       </ul>
+    </div>
+    <figure class="hero__figure">
+      <img src="assets/img/hero.jpg"
+           srcset="assets/img/hero-sm.jpg 560w, assets/img/hero.jpg 747w"
+           sizes="(max-width: 900px) 100vw, 46vw"
+           width="747" height="934" fetchpriority="high" decoding="async"
+           alt="Rooftop mechanical services: packaged air handling units and insulated ductwork running across a building roof">
+    </figure>
+  </section>
 
-      <div class="contact__areas">
-        <span class="k">Service areas</span>
-        <ul class="chips">
-          <li>Nairobi</li><li>Kiambu</li><li>Machakos</li><li>Kajiado</li><li>Nakuru</li><li>Mombasa</li><li>Kisumu</li><li>Eldoret</li>
-        </ul>
+  <!-- Company -->
+  <section class="intro" id="about">
+    <div class="wrap">
+      <div class="intro__media">
+        <img src="assets/img/duct.jpg"
+             srcset="assets/img/duct-sm.jpg 500w, assets/img/duct.jpg 820w"
+             sizes="(max-width: 900px) 100vw, 30vw"
+             width="820" height="1093" loading="lazy" decoding="async"
+             alt="Close view of corrugated flexible ductwork">
+        <figcaption>Insulated flexible duct, riser detail</figcaption>
+      </div>
+      <div class="intro__body">
+        <h2 class="h2">Cooling is a system, not a box on a wall.</h2>
+        <p class="lead">Most discomfort we are asked to fix started before any equipment was chosen: a room that was never load-calculated, a condensate route improvised on site, a condenser boxed into a wall it cannot breathe through.</p>
+        <p>We work from the building outwards — surveying the space, sizing the system, and detailing pipework, drainage and service access before anything is ordered. Then we install it, commission it, and stay on for the years of servicing that follow.</p>
+        <figure class="tagline">
+          <blockquote>Engineering comfort. Delivering excellence.</blockquote>
+        </figure>
       </div>
     </div>
+  </section>
 
-    <div class="contact__form">
-      <form id="enquiry-form" novalidate>
-        <p class="form__title">Request a survey or quote</p>
+  <!-- Services -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h2">Services</h2>
+        <p>Six disciplines under one contractor, so responsibility does not end at the edge of somebody else&rsquo;s scope — from the first load calculation to the cold room that has to hold temperature overnight.</p>
+      </div>
 
-        <div class="form__row">
-          <label>
-            <span>Full name</span>
-            <input name="name" required autocomplete="name" placeholder="Grace Wanjiru">
-          </label>
-          <label>
-            <span>Phone / WhatsApp</span>
-            <input name="phone" required inputmode="tel" autocomplete="tel" placeholder="0712 000 000">
-          </label>
-        </div>
-
-        <label>
-          <span>Email</span>
-          <input type="email" name="email" autocomplete="email" placeholder="you@company.co.ke">
-        </label>
-
-        <div class="form__row">
-          <label>
-            <span>Service</span>
-            <select name="service">
-              <option>Air conditioning</option>
-              <option>Maintenance &amp; servicing</option>
-              <option>Refrigeration</option>
-              <option>Cold rooms</option>
-              <option>VRF &amp; VRV</option>
-              <option>Consultancy</option>
-            </select>
-          </label>
-          <label>
-            <span>Location</span>
-            <input name="location" placeholder="Westlands, Nairobi">
-          </label>
-        </div>
-
-        <label>
-          <span>Project details</span>
-          <textarea name="message" rows="4" placeholder="Room sizes, number of units, timeline…"></textarea>
-        </label>
-
-        <button class="btn btn--block" type="submit">
-          Send via WhatsApp
-          <svg class="btn__icon" aria-hidden="true"><use href="#ic-whatsapp"/></svg>
-        </button>
-        <p class="form__note">Your answers open in WhatsApp, ready to send. Prefer email? <a href="mailto:hello@razuree.co.ke">hello@razuree.co.ke</a></p>
-        <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
-      </form>
+      <ol class="service-list">
+        <li>
+          <a class="service" href="#contact">
+            <span class="service__name">Air conditioning installation</span>
+            <span class="service__desc">Split, cassette, ducted and multi-split systems for offices, retail, hospitality and residences — sized from a room-by-room heat load, with pipework and drainage detailed in advance.</span>
+            <span class="service__meta">Split · Cassette · Ducted · Multi-split</span>
+            <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="service" href="#contact">
+            <span class="service__name">HVAC maintenance &amp; servicing</span>
+            <span class="service__desc">Planned servicing of installed systems: filters and coils, refrigerant charge, electrical checks and drainage — recorded each visit so the next one has a baseline to work from.</span>
+            <span class="service__meta">Planned · Reactive · Contract</span>
+            <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="service" href="#contact">
+            <span class="service__name">Refrigeration systems</span>
+            <span class="service__desc">Commercial refrigeration for kitchens, bars, retail and processing: condensing units, evaporators, pipework and controls, installed and serviced as a matched set.</span>
+            <span class="service__meta">Kitchens · Bars · Retail</span>
+            <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="service" href="#contact">
+            <span class="service__name">Cold rooms</span>
+            <span class="service__desc">Modular and built-in rooms for food, agriculture and hospitality, with refrigeration selected against the room&rsquo;s duty, insulation and door traffic rather than floor area alone.</span>
+            <span class="service__meta">Chiller · Freezer · Modular</span>
+            <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="service" href="#contact">
+            <span class="service__name">VRF &amp; VRV systems</span>
+            <span class="service__desc">Multi-zone systems for buildings that need room-by-room control: design, installation, commissioning and the service regime that keeps them running efficiently at part load.</span>
+            <span class="service__meta">Multi-zone · Heat recovery · Controls</span>
+            <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="service" href="#contact">
+            <span class="service__name">Consultancy &amp; support</span>
+            <span class="service__desc">Load calculations, equipment selection, drawings and specifications, site supervision and technical support for clients, consultants and main contractors.</span>
+            <span class="service__meta">Loads · Specifications · Supervision</span>
+            <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+          </a>
+        </li>
+      </ol>
     </div>
-  </div>
-</section>
+  </section>
+
+  <!-- Environment band -->
+  <section class="band" aria-labelledby="band-title">
+    <img class="band__img" src="assets/img/coldroom.jpg"
+         srcset="assets/img/coldroom-sm.jpg 960w, assets/img/coldroom.jpg 1600w"
+         sizes="100vw" width="1600" height="900" loading="lazy" decoding="async"
+         alt="Refrigeration plant: condensing unit, receiver and pipework serving a cold room">
+    <div class="band__panel">
+      <h2 class="h2" id="band-title">Specified for the climate it has to work in.</h2>
+      <p>High ambient temperatures, dust, unstable power and, on the coast, salt-laden air. Equipment selection, protection and service intervals follow from those conditions — not from what a catalogue says the unit can do in a laboratory.</p>
+      <a class="link-arrow link-arrow--light" href="#capabilities">How we specify a system</a>
+    </div>
+  </section>
+
+  <!-- Capability -->
+  <section class="capabilities" id="capabilities">
+    <div class="wrap">
+      <div class="capabilities__inner">
+        <div class="capabilities__main">
+          <div class="capabilities__head">
+            <h2 class="h2">Technical capability</h2>
+            <p>The scope we are set up to deliver, from a single split unit in a server room to a building-wide system with its own controls.</p>
+          </div>
+          <div class="capabilities__grid">
+            <div class="cap">
+              <h3>Air side</h3>
+              <ul>
+                <li>Split and multi-split systems</li>
+                <li>Cassette and ducted units</li>
+                <li>VRF / VRV multi-zone</li>
+                <li>Fresh air and exhaust</li>
+              </ul>
+            </div>
+            <div class="cap">
+              <h3>Refrigeration</h3>
+              <ul>
+                <li>Condensing units</li>
+                <li>Evaporators and coils</li>
+                <li>Display and storage cases</li>
+                <li>Cold room construction</li>
+              </ul>
+            </div>
+            <div class="cap">
+              <h3>Controls &amp; commissioning</h3>
+              <ul>
+                <li>Thermostats and controllers</li>
+                <li>BMS interfaces</li>
+                <li>Testing and balancing</li>
+                <li>Handover documentation</li>
+              </ul>
+            </div>
+            <div class="cap">
+              <h3>Service</h3>
+              <ul>
+                <li>Planned maintenance</li>
+                <li>Breakdown attendance</li>
+                <li>Spare parts sourcing</li>
+                <li>System upgrades</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <figure class="capabilities__figure">
+          <img src="assets/img/plant.jpg"
+               srcset="assets/img/plant-sm.jpg 620w, assets/img/plant.jpg 960w"
+               sizes="(max-width: 900px) 100vw, 40vw"
+               width="960" height="640" loading="lazy" decoding="async"
+               alt="Close view of an industrial valve and pipework assembly">
+          <figcaption>Valve and pipework detail</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sectors -->
+  <section class="sectors" id="sectors">
+    <div class="wrap">
+      <div class="sectors__head">
+        <h2 class="h2">Where the work runs</h2>
+        <p>Buildings and businesses where cooling is either the working environment or the product itself.</p>
+      </div>
+      <ul class="sector-list">
+        <li><h3>Offices &amp; commercial</h3><p>Open floors, meeting rooms, server rooms.</p></li>
+        <li><h3>Hospitality</h3><p>Hotels, restaurants, bars and kitchens.</p></li>
+        <li><h3>Retail &amp; supermarkets</h3><p>Display cases, back-of-house, comfort cooling.</p></li>
+        <li><h3>Food &amp; agriculture</h3><p>Cold rooms, packhouses and produce storage.</p></li>
+        <li><h3>Healthcare</h3><p>Consulting rooms, pharmacies and laboratories.</p></li>
+        <li><h3>Education</h3><p>Classrooms, halls and computer laboratories.</p></li>
+        <li><h3>Residential</h3><p>Apartments, townhouses and home offices.</p></li>
+        <li><h3>Light industry</h3><p>Workshops, warehouses, production areas.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="process" id="process">
+    <div class="wrap">
+      <div class="process__head">
+        <h2 class="h2">How a project runs</h2>
+        <p>Four stages, one point of contact, and a written record of what was agreed at each one.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="step__num">01</span>
+          <h3>Survey</h3>
+          <p>A visit to measure the space and check power, drainage, access and existing services against what the system has to achieve.</p>
+        </li>
+        <li>
+          <span class="step__num">02</span>
+          <h3>Design &amp; proposal</h3>
+          <p>Heat load, equipment selection and routes, set out in a written scope with the price for each stage.</p>
+        </li>
+        <li>
+          <span class="step__num">03</span>
+          <h3>Installation</h3>
+          <p>Pipework, ductwork, wiring and controls installed to the drawings, with the site protected and left clean.</p>
+        </li>
+        <li>
+          <span class="step__num">04</span>
+          <h3>Handover &amp; service</h3>
+          <p>Commissioning, a walkthrough of the controls, and a maintenance arrangement if you want one.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="faq__inner">
+        <div class="faq__head">
+          <h2 class="h2">Questions we get asked</h2>
+          <p>Anything not covered here, ask directly — the fastest route is usually WhatsApp.</p>
+          <a class="link-arrow" href="https://wa.me/254712000000?text=Hi%20RAZUREE%2C%20I%20have%20a%20question%20about%20a%20project.">Ask on WhatsApp</a>
+        </div>
+        <div class="faq__list">
+          <details>
+            <summary>Do you supply equipment as well as install it?</summary>
+            <p>Both. We can supply and install, or install equipment you have already specified — in which case we check it suits the space and the load before work starts.</p>
+          </details>
+          <details>
+            <summary>Which systems do you work on?</summary>
+            <p>Split, cassette, ducted and multi-split air conditioning, VRF and VRV systems, commercial refrigeration, cold rooms, and the controls and maintenance that go with them.</p>
+          </details>
+          <details>
+            <summary>Do you work outside Nairobi?</summary>
+            <p>Yes. Projects are delivered across Kenya, and travel or accommodation is set out in the quotation rather than added later.</p>
+          </details>
+          <details>
+            <summary>What does a site survey involve?</summary>
+            <p>A visit to measure the space and check power, drainage, access and existing services. The proposal is built from the building, not from a room count over the phone.</p>
+          </details>
+          <details>
+            <summary>Can you take over maintenance of an existing system?</summary>
+            <p>Usually, subject to a condition check. If equipment is at the end of its life we will say so rather than sell a service contract it cannot support.</p>
+          </details>
+          <details>
+            <summary>Do you work with consultants and main contractors?</summary>
+            <p>Yes — load calculations, drawings, specifications and site supervision can be provided as part of the package.</p>
+          </details>
+          <details>
+            <summary>How do I get a quotation?</summary>
+            <p>Send the details through the form below or on WhatsApp. We come back with questions or a proposal, and arrange a site visit where one is needed.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact__inner">
+        <div class="contact__info">
+          <h2 class="h2">Tell us about the building.</h2>
+          <p>The room that will not cool, the stock that has to stay cold, or the system that keeps tripping. We will come back with questions or a proposal.</p>
+
+          <dl class="contact__details">
+            <div>
+              <dt>Telephone / WhatsApp</dt>
+              <dd><a href="tel:+254712000000">+254 712 000 000</a></dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:hello@razuree.co.ke">hello@razuree.co.ke</a></dd>
+            </div>
+            <div>
+              <dt>Office</dt>
+              <dd>Ruaraka, off Thika Road, Nairobi</dd>
+            </div>
+            <div>
+              <dt>Hours</dt>
+              <dd>Mon–Fri 08:00–17:30<br>Sat 09:00–13:00</dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="form" id="quote-form" novalidate>
+          <div class="form__row">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Grace Wanjiru" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone / WhatsApp</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="0712 000 000" required>
+            </div>
+          </div>
+          <div class="form__row">
+            <div class="field">
+              <label for="email">Email <span class="field__hint">optional</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.co.ke">
+            </div>
+            <div class="field">
+              <label for="service">Service</label>
+              <select id="service" name="service">
+                <option>Air conditioning installation</option>
+                <option>HVAC maintenance &amp; servicing</option>
+                <option>Refrigeration systems</option>
+                <option>Cold rooms</option>
+                <option>VRF &amp; VRV systems</option>
+                <option>Consultancy &amp; support</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="location">Location</label>
+            <input id="location" name="location" type="text" placeholder="Westlands, Nairobi">
+          </div>
+          <div class="field">
+            <label for="details">Project details</label>
+            <textarea id="details" name="details" rows="3" placeholder="Room sizes, number of units, what needs to stay cold, timeline…"></textarea>
+          </div>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+          <div class="form__foot">
+            <button class="btn btn--cream" type="submit">Send via WhatsApp</button>
+            <p class="form__note">Your answers open in WhatsApp, ready to send. Prefer email? <a href="mailto:hello@razuree.co.ke">hello@razuree.co.ke</a></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
 </main>
 
-<footer class="site-foot">
-  <div class="wrap site-foot__top">
-    <div class="site-foot__brand">
-      <a class="brand" href="#top">
-        <svg class="brand__mark" aria-hidden="true"><use href="#snowflake"/></svg>
-        <span class="brand__type">
-          <span class="brand__name">RAZUREE</span>
-          <span class="brand__sub">HVAC SOLUTIONS</span>
-        </span>
-      </a>
-      <p>Engineering comfort. Delivering excellence.</p>
-      <span class="site-foot__loc">Nairobi, Kenya · Serving the region since 2017</span>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="#top" aria-label="RAZUREE HVAC Solutions — back to top">
+          <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round">
+              <g id="flake-arm-f">
+                <path d="M12 1.9v20.2"/>
+                <path d="M12 5.7 9.2 2.9M12 5.7l2.8-2.8"/>
+                <path d="M12 18.3l-2.8 2.8M12 18.3l2.8 2.8"/>
+              </g>
+              <use href="#flake-arm-f" transform="rotate(60 12 12)"/>
+              <use href="#flake-arm-f" transform="rotate(120 12 12)"/>
+            </g>
+          </svg>
+          <span class="brand__text">
+            <span class="brand__name">RAZUREE</span>
+            <span class="brand__sub">HVAC Solutions</span>
+          </span>
+        </a>
+        <p class="footer__tagline">Engineering comfort.<br>Delivering excellence.</p>
+        <p class="footer__place">Nairobi, Kenya · Nationwide service</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Services">
+        <h2>Services</h2>
+        <ul>
+          <li><a href="#services">Air conditioning</a></li>
+          <li><a href="#services">Maintenance &amp; servicing</a></li>
+          <li><a href="#services">Refrigeration</a></li>
+          <li><a href="#services">Cold rooms</a></li>
+          <li><a href="#services">VRF &amp; VRV</a></li>
+          <li><a href="#services">Consultancy</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__nav" aria-label="Company">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#capabilities">Technical capability</a></li>
+          <li><a href="#sectors">Sectors</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__contact">
+        <h2>Contact</h2>
+        <p><a href="tel:+254712000000">+254 712 000 000</a></p>
+        <p><a href="mailto:hello@razuree.co.ke">hello@razuree.co.ke</a></p>
+        <p><a href="https://wa.me/254712000000?text=Hi%20RAZUREE%2C%20I%27d%20like%20a%20quotation.">WhatsApp</a></p>
+        <p class="footer__addr">Ruaraka, off Thika Road<br>Nairobi, Kenya</p>
+      </div>
     </div>
 
-    <nav class="site-foot__nav" aria-label="Footer">
-      <div>
-        <h2>Services</h2>
-        <a href="#services">Air conditioning</a>
-        <a href="#services">Maintenance</a>
-        <a href="#services">Refrigeration</a>
-        <a href="#services">Cold rooms</a>
-        <a href="#services">VRF &amp; VRV</a>
-      </div>
-      <div>
-        <h2>Company</h2>
-        <a href="#why">Why us</a>
-        <a href="#process">Process</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contact">Contact</a>
-      </div>
-      <div>
-        <h2>Contact</h2>
-        <a href="tel:+254712000000">+254 712 000 000</a>
-        <a href="mailto:hello@razuree.co.ke">hello@razuree.co.ke</a>
-        <a href="https://wa.me/254712000000" target="_blank" rel="noopener">WhatsApp</a>
-      </div>
-    </nav>
-  </div>
-
-  <div class="wrap site-foot__bottom">
-    <p>© <span id="year">2026</span> Razuree HVAC Solutions. All rights reserved.</p>
-    <p class="site-foot__legal">EPRA licensed · NCA registered · Prices exclude VAT unless stated</p>
+    <div class="footer__base">
+      <p>© <span id="year">2026</span> RAZUREE HVAC Solutions. All rights reserved.</p>
+      <p class="footer__credits">Photography: rooftop plant © Marek Ślusarczyk / CC BY 3.0; refrigeration plant © Mesadbal / CC BY 4.0; duct and valve details via StockSnap (CC0). Illustrative images, not project photography.</p>
+    </div>
   </div>
 </footer>
-
-<a class="float-wa" href="https://wa.me/254712000000?text=Hi%20RAZUREE%2C%20I%27d%20like%20a%20quote." target="_blank" rel="noopener" aria-label="Chat with RAZUREE on WhatsApp">
-  <svg aria-hidden="true"><use href="#ic-whatsapp"/></svg>
-</a>
 
 <script type="application/ld+json">
 {
@@ -736,11 +497,9 @@
   "@type": "HVACBusiness",
   "name": "Razuree HVAC Solutions",
   "slogan": "Engineering comfort. Delivering excellence.",
-  "description": "Design, installation and maintenance of air conditioning, refrigeration, cold-room and VRF systems across Kenya.",
+  "description": "Design, installation and maintenance of air conditioning, refrigeration, cold room and VRF systems across Kenya.",
   "telephone": "+254712000000",
   "email": "hello@razuree.co.ke",
-  "url": "https://razuree.co.ke",
-  "priceRange": "KES",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Ruaraka, off Thika Road",
@@ -748,10 +507,6 @@
     "addressCountry": "KE"
   },
   "areaServed": ["Nairobi", "Kiambu", "Machakos", "Kajiado", "Nakuru", "Mombasa", "Kisumu", "Eldoret"],
-  "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "17:30" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "13:00" }
-  ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "HVAC services",
